@@ -1,0 +1,242 @@
+[
+ {
+  "slug": "cover-letter-structure",
+  "title": "Cover Letter Format: Copy-Ready Template in 4 Parts",
+  "category": "Checklists",
+  "description": "Cover letter format in four parts: role, proof, reason and next step. Copy the template and layout, keep it to 120 to 200 words.",
+  "url": "https://resumelink.cc/roles/cover-letter-structure/",
+  "lang": "en"
+ },
+ {
+  "slug": "email-networking-templates",
+  "title": "Networking Emails That Get Replies",
+  "category": "Guides & Strategy",
+  "description": "Short, polite messages for reaching someone new, following up and reconnecting.",
+  "url": "https://resumelink.cc/roles/email-networking-templates/",
+  "lang": "en"
+ },
+ {
+  "slug": "gap-year-explanation",
+  "title": "How to Explain a Career Gap",
+  "category": "Guides & Strategy",
+  "description": "One honest sentence about the gap, then back to what you can do now.",
+  "url": "https://resumelink.cc/roles/gap-year-explanation/",
+  "lang": "en"
+ },
+ {
+  "slug": "handling-job-rejection",
+  "title": "What to Do After a Job Rejection",
+  "category": "Guides & Strategy",
+  "description": "Ask for feedback, find the weak stage and protect your energy.",
+  "url": "https://resumelink.cc/roles/handling-job-rejection/",
+  "lang": "en"
+ },
+ {
+  "slug": "interview-prep-sheet",
+  "title": "One-Evening Interview Preparation Sheet",
+  "category": "Guides & Strategy",
+  "description": "Study the role, prepare five stories and bring your own questions.",
+  "url": "https://resumelink.cc/roles/interview-prep-sheet/",
+  "lang": "en"
+ },
+ {
+  "slug": "linkedin-profile-optimization",
+  "title": "A LinkedIn Profile People Can Find",
+  "category": "Guides & Strategy",
+  "description": "What to fill in first so recruiters understand who you are and what you can do.",
+  "url": "https://resumelink.cc/roles/linkedin-profile-optimization/",
+  "lang": "en"
+ },
+ {
+  "slug": "personal-branding-basics",
+  "title": "Personal Branding Without the Hype",
+  "category": "Guides & Strategy",
+  "description": "Be known for something specific by showing real work consistently.",
+  "url": "https://resumelink.cc/roles/personal-branding-basics/",
+  "lang": "en"
+ },
+ {
+  "slug": "questions-for-interviewers",
+  "title": "Good Questions to Ask at the End of an Interview",
+  "category": "Guides & Strategy",
+  "description": "Questions that reveal how the job really works and show you are thinking ahead.",
+  "url": "https://resumelink.cc/roles/questions-for-interviewers/",
+  "lang": "en"
+ },
+ {
+  "slug": "referral-request-guide",
+  "title": "How to Ask for a Referral: Email and Message Templates",
+  "category": "Guides & Strategy",
+  "description": "How to ask for a referral by email or message: who to ask, a subject line, copy-ready templates, a follow-up and a summary your contact can forward.",
+  "url": "https://resumelink.cc/roles/referral-request-guide/",
+  "lang": "en"
+ },
+ {
+  "slug": "remote-work-readiness",
+  "title": "Are You Ready for Remote Work?",
+  "category": "Guides & Strategy",
+  "description": "A checklist for equipment, habits, communication and avoiding scams.",
+  "url": "https://resumelink.cc/roles/remote-work-readiness/",
+  "lang": "en"
+ },
+ {
+  "slug": "resume-final-checklist",
+  "title": "Resume Checklist Before You Send",
+  "category": "Checklists",
+  "description": "Twenty minutes of checks that remove common reasons for a quick rejection.",
+  "url": "https://resumelink.cc/roles/resume-final-checklist/",
+  "lang": "en"
+ },
+ {
+  "slug": "salary-negotiation-tips",
+  "title": "Salary Negotiation: What to Say",
+  "category": "Guides & Strategy",
+  "description": "Research the market, name a range and answer pushback calmly.",
+  "url": "https://resumelink.cc/roles/salary-negotiation-tips/",
+  "lang": "en"
+ },
+ {
+  "slug": "soft-skills-masterlist",
+  "title": "Soft Skills and How to Prove Them",
+  "category": "Guides & Strategy",
+  "description": "A list of useful soft skills, each with a way to show evidence instead of adjectives.",
+  "url": "https://resumelink.cc/roles/soft-skills-masterlist/",
+  "lang": "en"
+ },
+ {
+  "slug": "video-interview-setup",
+  "title": "Video Interview Setup Without Surprises",
+  "category": "Guides & Strategy",
+  "description": "Camera, light, sound and what to say if the connection drops.",
+  "url": "https://resumelink.cc/roles/video-interview-setup/",
+  "lang": "en"
+ },
+ {
+  "slug": "kak-napisat-rezume",
+  "title": "Как написать резюме: структура и пример по шагам",
+  "description": "Как написать резюме: какие разделы нужны, в каком порядке, сколько страниц. Шаблон, пример строки опыта и проверка перед отправкой.",
+  "url": "https://resumelink.cc/guides-ru/kak-napisat-rezume/",
+  "lang": "ru",
+  "order": 11
+ },
+ {
+  "slug": "peregovory-o-zarplate",
+  "title": "Переговоры о зарплате: как называть сумму",
+  "description": "Как узнать рынок, назвать диапазон и спокойно ответить на «это дорого».",
+  "url": "https://resumelink.cc/guides-ru/peregovory-o-zarplate/",
+  "lang": "ru",
+  "order": 6
+ },
+ {
+  "slug": "pereryv-v-stazhe",
+  "title": "Перерыв в стаже: как объяснить",
+  "description": "Коротко, честно и с переходом к тому, что вы умеете сейчас.",
+  "url": "https://resumelink.cc/guides-ru/pereryv-v-stazhe/",
+  "lang": "ru",
+  "order": 9
+ },
+ {
+  "slug": "pervye-90-dney",
+  "title": "Первые 90 дней на новой работе",
+  "description": "Как быстро разобраться, показать пользу и не перегореть.",
+  "url": "https://resumelink.cc/guides-ru/pervye-90-dney/",
+  "lang": "ru",
+  "order": 10
+ },
+ {
+  "slug": "podgotovka-k-sobesedovaniyu",
+  "title": "Подготовка к собеседованию за один вечер",
+  "description": "План: изучить вакансию, подготовить пять историй и свои вопросы работодателю.",
+  "url": "https://resumelink.cc/guides-ru/podgotovka-k-sobesedovaniyu/",
+  "lang": "ru",
+  "order": 4
+ },
+ {
+  "slug": "posle-otkaza",
+  "title": "Что делать после отказа",
+  "description": "Как попросить обратную связь, разобрать причины и не потерять силы.",
+  "url": "https://resumelink.cc/guides-ru/posle-otkaza/",
+  "lang": "ru",
+  "order": 7
+ },
+ {
+  "slug": "profil-linkedin",
+  "title": "Профиль LinkedIn, который находят",
+  "description": "Что заполнить в первую очередь, чтобы рекрутеры понимали, кто вы и что умеете.",
+  "url": "https://resumelink.cc/guides-ru/profil-linkedin/",
+  "lang": "ru",
+  "order": 3
+ },
+ {
+  "slug": "rasskaz-o-sebe-na-sobesedovanii",
+  "title": "Расскажите о себе на собеседовании: схема и пример ответа",
+  "description": "Как ответить на вопрос «расскажите о себе» на собеседовании: схема из трёх частей, пример ответа на 1–2 минуты и чего не говорить.",
+  "url": "https://resumelink.cc/guides-ru/rasskaz-o-sebe-na-sobesedovanii/",
+  "lang": "ru",
+  "order": 13
+ },
+ {
+  "slug": "rezume-bez-opyta",
+  "title": "Резюме без опыта работы: что писать и как оформить",
+  "description": "Как составить резюме без опыта работы: что писать вместо опыта, как показать учёбу, проекты и волонтёрство. Шаблон и частые ошибки.",
+  "url": "https://resumelink.cc/guides-ru/rezume-bez-opyta/",
+  "lang": "ru",
+  "order": 12
+ },
+ {
+  "slug": "rezume-chek-list",
+  "title": "Чек-лист резюме перед отправкой",
+  "description": "Двадцать минут проверки, которые убирают самые частые причины отказа на первом просмотре.",
+  "url": "https://resumelink.cc/guides-ru/rezume-chek-list/",
+  "lang": "ru",
+  "order": 1
+ },
+ {
+  "slug": "rezume-dlya-raboty-za-rubezhom",
+  "title": "Резюме для работы за границей: что учесть",
+  "description": "Как подготовить резюме для работы за границей: язык, формат, фото и личные данные, перевод документов. Что проверить в стране, куда вы едете.",
+  "url": "https://resumelink.cc/guides-ru/rezume-dlya-raboty-za-rubezhom/",
+  "lang": "ru",
+  "order": 16
+ },
+ {
+  "slug": "slabye-storony-na-sobesedovanii",
+  "title": "Слабые стороны на собеседовании: как отвечать честно",
+  "description": "Как ответить на вопрос о слабых сторонах на собеседовании: схема ответа, честные примеры и чего избегать. Без клише вроде «я перфекционист».",
+  "url": "https://resumelink.cc/guides-ru/slabye-storony-na-sobesedovanii/",
+  "lang": "ru",
+  "order": 15
+ },
+ {
+  "slug": "smena-professii",
+  "title": "Смена профессии: пошаговый план",
+  "description": "Как проверить новое направление малыми шагами и объяснить переход работодателю.",
+  "url": "https://resumelink.cc/guides-ru/smena-professii/",
+  "lang": "ru",
+  "order": 8
+ },
+ {
+  "slug": "soprovoditelnoe-pismo",
+  "title": "Что писать в сопроводительном письме: шаблон и образец",
+  "description": "Что писать в сопроводительном письме: четыре части, шаблон, заполненный образец, как начать и как отправить по почте. Сколько слов и какие ошибки.",
+  "url": "https://resumelink.cc/guides-ru/soprovoditelnoe-pismo/",
+  "lang": "ru",
+  "order": 2
+ },
+ {
+  "slug": "video-sobesedovanie",
+  "title": "Видеособеседование без сюрпризов",
+  "description": "Техника, свет, фон и что делать, если связь пропала.",
+  "url": "https://resumelink.cc/guides-ru/video-sobesedovanie/",
+  "lang": "ru",
+  "order": 5
+ },
+ {
+  "slug": "voprosy-rabotodatelyu-na-sobesedovanii",
+  "title": "Какие вопросы задать работодателю на собеседовании",
+  "description": "Какие вопросы задать работодателю в конце собеседования: про задачи, команду, оценку работы и следующие шаги. Список и чего не спрашивать.",
+  "url": "https://resumelink.cc/guides-ru/voprosy-rabotodatelyu-na-sobesedovanii/",
+  "lang": "ru",
+  "order": 14
+ }
+]
