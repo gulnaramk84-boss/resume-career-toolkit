@@ -5,7 +5,7 @@
     {
       "name": "resume-career-toolkit",
       "source": "./plugin",
-      "description": "Tailor a resume to a job advert, write a short cover letter, prepare interview stories. Open role data included."
+      "description": "Tailor a resume to a job advert, write a short cover letter, prepare interview stories."
     }
   ]
 }

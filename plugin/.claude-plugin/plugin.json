@@ -1,9 +1,10 @@
 {
   "name": "resume-career-toolkit",
-  "description": "Skills for tailoring a resume to a job advert, writing a short cover letter and preparing interview stories. Includes open data: ATS keywords, resume bullet patterns and interview questions for 225 roles.",
+  "description": "Skills for tailoring a resume to a job advert, writing a short cover letter and preparing interview stories.",
   "version": "1.0.0",
   "author": { "name": "ResumeLink", "url": "https://resumelink.cc" },
   "homepage": "https://resumelink.cc",
+  "privacyPolicyUrl": "https://resumelink.cc/policy#claude-plugin",
   "license": "CC-BY-4.0",
   "keywords": ["resume", "cv", "ats", "cover-letter", "interview", "job-search", "career"]
 }

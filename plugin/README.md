@@ -8,4 +8,4 @@ Three skills for job seekers, made by [ResumeLink](https://resumelink.cc):
 
 The plugin holds text instructions only: no scripts, hooks or servers, and it sends no data anywhere. Open data for 225 roles is published separately in the [repository](https://github.com/gulnaramk84-boss/resume-career-toolkit/tree/main/data).
 
-Licence: CC BY 4.0.
+[Privacy policy](https://resumelink.cc/policy#claude-plugin). Licence: CC BY 4.0.
