@@ -10,9 +10,9 @@ Made by [ResumeLink](https://resumelink.cc): free resume to a shareable link, AT
 |---|---|---|
 | [`data/roles.json`](data/roles.json), [`roles.csv`](data/roles.csv) | 225 roles: 10 ATS keywords, key skills, tools, 3 resume bullet patterns, 5 interview questions, common mistakes, insights, 4-week action plan, certifications, career transitions, sources | resume tools, chatbots, job boards, RAG |
 | [`data/guides.json`](data/guides.json) | 14 English + 16 Russian job-search guides with URLs | link targets, retrieval |
-| [`skills/resume-tailor`](skills/resume-tailor/SKILL.md) | Gap table between resume and advert, honest bullet rewrite | Claude Code / agent skills |
-| [`skills/cover-letter`](skills/cover-letter/SKILL.md) | 4-part letter, 120-200 words | same |
-| [`skills/interview-prep`](skills/interview-prep/SKILL.md) | One-evening plan: 5 STAR stories, intro, questions to ask | same |
+| [`plugin/skills/resume-tailor`](plugin/skills/resume-tailor/SKILL.md) | Gap table between resume and advert, honest bullet rewrite | Claude Code / agent skills |
+| [`plugin/skills/cover-letter`](plugin/skills/cover-letter/SKILL.md) | 4-part letter, 120-200 words | same |
+| [`plugin/skills/interview-prep`](plugin/skills/interview-prep/SKILL.md) | One-evening plan: 5 STAR stories, intro, questions to ask | same |
 | [`templates/`](templates) | Resume checklist, salary phrases, STAR table | copy and use |
 
 ## Install as a Claude Code plugin
@@ -22,7 +22,7 @@ Made by [ResumeLink](https://resumelink.cc): free resume to a shareable link, AT
 /plugin install resume-career-toolkit@resumelink-career
 ```
 
-Or copy any folder from `skills/` into `~/.claude/skills/`.
+Or copy any folder from `plugin/skills/` into `~/.claude/skills/`.
 
 ## What the data shows (computed from `data/roles.json`)
 

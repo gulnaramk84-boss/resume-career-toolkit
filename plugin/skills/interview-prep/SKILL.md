@@ -25,7 +25,7 @@ I am a [role] with experience in [area]. I am strongest at [skill]; for example,
 Then give a 30-second version.
 
 ## 4. Questions they will ask
-Walk through: "Tell me about yourself", "Why this role / company", "A mistake you made", "Your weaknesses" (a real, fixable one plus what you do about it), "Why did you leave", "Salary expectations" (a range, with the target near the lower end; see the salary guide). For role-specific questions use `interview_questions` in `data/roles.json` for the closest role.
+Walk through: "Tell me about yourself", "Why this role / company", "A mistake you made", "Your weaknesses" (a real, fixable one plus what you do about it), "Why did you leave", "Salary expectations" (a range, with the target near the lower end; see the salary guide). For role-specific questions use `interview_questions` in the open data file https://github.com/gulnaramk84-boss/resume-career-toolkit/blob/main/data/roles.json for the closest role.
 
 ## 5. Questions to ask them (prepare six, ask two or three)
 - What does success look like after three months?

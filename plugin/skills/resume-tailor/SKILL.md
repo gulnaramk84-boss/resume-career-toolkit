@@ -8,7 +8,7 @@ description: Tailor a resume to one specific job advert. Use when the user paste
 Goal: a resume the reader can match to the advert in 10 seconds, without a single invented fact.
 
 ## Inputs
-Resume text and the job advert. If either is missing, ask for it once. Optional: `data/roles.json` in this toolkit holds `ats_keywords`, `skills` and `resume_bullets` for 225 roles; use the closest role only as a hint for wording, never as a source of the user's facts.
+Resume text and the job advert. If either is missing, ask for it once. Optional: the open data file https://github.com/gulnaramk84-boss/resume-career-toolkit/blob/main/data/roles.json holds `ats_keywords`, `skills` and `resume_bullets` for 225 roles; use the closest role only as a hint for wording, never as a source of the user's facts.
 
 ## Steps
 1. **Read the advert, not the title.** List the 3 main tasks and the 5-8 hard requirements (tools, skills, certificates, years, language, location). Words repeated in the advert matter most.

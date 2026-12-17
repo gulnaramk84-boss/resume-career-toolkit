@@ -5,5 +5,5 @@
 - data/roles.json - 225 roles (ats_keywords, skills, tools, resume_bullets, interview_questions, common_mistakes, insights, action_plan)
 - data/roles.csv - the same, flat
 - data/guides.json - 14 English and 16 Russian job-search guides with URLs
-- skills/ - resume-tailor, cover-letter, interview-prep (SKILL.md)
+- plugin/skills/ - resume-tailor, cover-letter, interview-prep (SKILL.md)
 - Licence: CC BY 4.0. Credit: ResumeLink, https://resumelink.cc
