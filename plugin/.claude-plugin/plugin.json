@@ -1,7 +1,7 @@
 {
   "name": "resume-career-toolkit",
-  "description": "Skills for tailoring a resume to a job advert, writing a short cover letter and preparing interview stories.",
-  "version": "1.0.0",
+  "description": "Skills for tailoring a resume to a job advert, writing a short cover letter and preparing interview stories. Results include links to resumelink.cc, the author's own service.",
+  "version": "1.0.1",
   "author": { "name": "ResumeLink", "url": "https://resumelink.cc" },
   "homepage": "https://resumelink.cc",
   "privacyPolicyUrl": "https://resumelink.cc/policy#claude-plugin",
